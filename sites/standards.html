@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SDD - Source's Data Document</title>
+        <link rel="stylesheet" href="static/style.css">
+    </head>
+    <body>
+        <div class="header">
+            <a href="">STANDARDS</a>|
+            <a href="../index.html">INDEX</a>
+        </div>
+        <div class="main">
+            <pre>Current SDD version: 1.0</pre>
+            <p>
+                <b>SDD (Source's Data Document)</b> is a 
+                human-readable data format designed as an alternative to traditional data formats such as JSON and XML.
+            </p>
+            <h2>Below are the rules of the SDD syntax</h2>
+            <hr>
+            <p>
+                Every SDD document starts with a version declaration:
+            </p>
+            <code>
+                SDD 1.0
+            </code>
+            
+            
+            <p>
+                to declare primitive values:
+            </p>
+            <code>
+                name is string "Source"
+                age is integer 17
+                version is decimal 1.5
+                active is boolean true
+                description is null
+            </code>
+            <p>
+                Current SDD data types are:
+            </p>
+            <ol>
+                <li>string</li>
+                <li>integer</li>
+                <li>decimal</li>
+                <li>boolean</li>
+                <li>null</li>
+            </ol>
+            <h2>Objects</h2>
+
+            <p>Objects use the contains keyword and terminate with end.</p>
+            <code>
+            SDD 1.0
+            
+            user contains
+            name is string "Source"
+                age is integer 17
+                active is boolean true
+            end
+            </code>
+            <h2>Arrays</h2>
+
+            <p>use the array keyword and terminate with end.</p> 
+
+            <code>
+                SDD 1.0
+
+                games is array
+                    string "MyGame"
+                    string "MyOS"
+                    string "SDD"
+                end
+            </code>
+            <h2>Nested structures</h2>
+            <p>Objects and arrays can be nested.</p>
+            <code>
+            SDD 1.0
+
+            players is array
+                contains
+                    name is string "Source"
+                    level is integer 25
+                    inventory is array
+                        string "Sword"
+                        string "Shield"
+                    end
+                end
+            end
+            </code>
+            <p>Using indentation is recommened to ensure readablility of the document</p>
+        </div>
+    </body>
+</html>
