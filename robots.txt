@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aleksander-sapieha.github.io/sdd-website/sitemap.xml
